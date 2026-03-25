@@ -1,0 +1,40 @@
+# Environnement Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Données locales
+data/
+logs/
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Éditeurs
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# Docker
+docker/postgres/data/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Chroma (si persistance locale)
+chroma_data/
+
+# Modèles téléchargés
+models/
